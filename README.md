@@ -1,26 +1,44 @@
 # Sistema Paralelo de Análise de Logs
 
-## Descrição
-Projeto acadêmico que implementa um sistema de análise de logs utilizando processamento paralelo com multiprocessing em Python.
+## Visão Geral
 
-## Funcionalidades
-- Leitura de múltiplos arquivos de log
-- Análise de tentativas de login, comandos suspeitos e eventos de firewall
-- Processamento paralelo com multiprocessing
-- Comunicação entre processos via Queue
-- Simulação de falhas em workers
-- Comparação entre execução serial e paralela
-- Geração de gráfico de desempenho com Matplotlib
+Este projeto implementa um sistema de análise de logs de segurança utilizando **processamento paralelo em Python**.
 
-## Tecnologias
-- Python 3
-- multiprocessing
-- Queue
-- Matplotlib
+O objetivo é demonstrar como a divisão de tarefas e o uso de múltiplos processos podem reduzir o tempo de execução no processamento de grandes volumes de dados.
+
+O sistema simula um ambiente de monitoramento de segurança com detecção de:
+
+- Tentativas de login falhas
+- Endereços IP suspeitos
+- Comandos maliciosos (wget, curl)
+- Eventos de firewall
+
+## Tecnologias Utilizadas
+
+- Python 3.10+
+- multiprocessing (processos paralelos)
+- queue (comunicação entre processos)
+- matplotlib (visualização de desempenho)
+
+## Dependências
+
+Antes de executar o projeto, instale as dependências:
+execute:
+pip install matplotlib
 
 ## Resultado
 O sistema demonstra ganho de performance significativo com paralelismo.
 
 ## Como executar
-```bash
+execute:
 python main.py
+
+## Sistema-Analise-Logs-Paralelo/
+│
+├── main.py            # Execução principal e comparação serial/paralela
+├── worker.py          # Processos paralelos (workers)
+├── analisador.py      # Lógica de análise dos logs
+├── logs/              # Arquivos de log utilizados no teste
+└── README.md
+
+
